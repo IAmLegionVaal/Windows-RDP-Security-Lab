@@ -31,6 +31,10 @@ A completed Windows security lab in which I configured and hardened Remote Deskt
 8. Reviewed event logs for successful and failed sign-ins.
 9. Confirmed that the Remote Desktop listener and service were operational.
 
+## Repairs and remediation performed
+
+The first connection tests did not allow the intended user to open a remote session. I corrected the approved group membership, reviewed the endpoint service and listener state, corrected the active firewall profile and rechecked the remote sign-in restrictions. I then repeated both successful and denied connection tests and reviewed the related Windows events to confirm the final result.
+
 ## Validation commands
 
 ```powershell
@@ -74,6 +78,8 @@ Remote Desktop access was available only to the approved accounts and was protec
 - No credentials, public addresses or real event records are included.
 - The lab did not expose RDP directly to the public internet.
 - All identifiers are generalized.
+
+**This was tested by me to be working. User experience may vary.**
 
 ## Author
 
